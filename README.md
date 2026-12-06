@@ -1,4 +1,4 @@
- # Matplotlib & Seaborn
+ Matplotlib & Seaborn
 
 **Turning data into visuals, and visuals into insights.**
 
@@ -8,7 +8,7 @@ Welcome to my data visualization journey! This repository contains my practice, 
 
 The goal of this repository is to develop my data visualization skills and learn how to present data in a clear, meaningful, and visually appealing way.
 
-# Libraries & Tools
+Libraries & Tools
 
 - **Python** — Programming language
 - **Matplotlib** — Creating and customizing plots
